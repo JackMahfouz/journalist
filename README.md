@@ -1,0 +1,1 @@
+Journalist, is a simple c library that is used to keep track of operations and states for data intensive application such as key-value stores, loggers, databases, or etc. it provides a simple interface to source events and replay event in case of mid-operation failure.
